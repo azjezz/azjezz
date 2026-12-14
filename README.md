@@ -1,15 +1,15 @@
 #### 👷 Recent Contributions
 
 - [carthage-software/mago](https://github.com/carthage-software/mago) - Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code. (today)
-- [php-standard-library/php-standard-library](https://github.com/php-standard-library/php-standard-library) - PHP Standard Library (1 day ago)
-- [php-standard-library/hash](https://github.com/php-standard-library/hash) - Cryptographic and non-cryptographic hashing with Algorithm enum, timing-safe comparison, and HMAC (1 day ago)
+- [php-standard-library/php-standard-library](https://github.com/php-standard-library/php-standard-library) - PHP Standard Library (2 days ago)
+- [php-standard-library/hash](https://github.com/php-standard-library/hash) - Cryptographic and non-cryptographic hashing with Algorithm enum, timing-safe comparison, and HMAC (2 days ago)
 
 ---
 
 #### 🔭 Recent Releases
 
-- [carthage-software/mago](https://github.com/carthage-software/mago) ([1.66.2](https://github.com/carthage-software/mago/releases/tag/1.66.2), today) - Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.
-- [carthage-software/ext-typst](https://github.com/carthage-software/ext-typst) ([0.6.0](https://github.com/carthage-software/ext-typst/releases/tag/0.6.0), 1 day ago) - A PHP extension that embeds the Typst typesetting engine.
+- [carthage-software/mago](https://github.com/carthage-software/mago) ([1.66.3](https://github.com/carthage-software/mago/releases/tag/1.66.3), today) - Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.
+- [carthage-software/ext-typst](https://github.com/carthage-software/ext-typst) ([0.6.0](https://github.com/carthage-software/ext-typst/releases/tag/0.6.0), 2 days ago) - A PHP extension that embeds the Typst typesetting engine.
 - [phpbench/phpbench](https://github.com/phpbench/phpbench) ([1.7.1](https://github.com/phpbench/phpbench/releases/tag/1.7.1), 3 weeks ago) - PHP Benchmarking framework
 
 ---
