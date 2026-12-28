@@ -8,7 +8,7 @@
 
 #### 🔭 Recent Releases
 
-- [carthage-software/mago](https://github.com/carthage-software/mago) ([1.72.3](https://github.com/carthage-software/mago/releases/tag/1.72.3), today) - Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.
+- [carthage-software/mago](https://github.com/carthage-software/mago) ([1.73.0](https://github.com/carthage-software/mago/releases/tag/1.73.0), today) - Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.
 - [php-standard-library/php-standard-library](https://github.com/php-standard-library/php-standard-library) ([6.4.4](https://github.com/php-standard-library/php-standard-library/releases/tag/6.4.4), 2 days ago) - PHP Standard Library
 - [php-standard-library/encoding](https://github.com/php-standard-library/encoding) ([6.4.4](https://github.com/php-standard-library/encoding/releases/tag/6.4.4), 2 days ago) - Binary-to-text encoding: Base64, Hex, and QuotedPrintable with streaming support
 
