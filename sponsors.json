@@ -204,5 +204,16 @@
       "isCustomAmount": true,
       "isOneTime": false
     }
+  ],
+  "100": [
+    {
+      "login": "monbillet",
+      "name": "monbillet.ch",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/80467109?v=4",
+      "websiteUrl": "https://monbillet.ch",
+      "monthlyPriceInDollars": 100,
+      "isCustomAmount": false,
+      "isOneTime": false
+    }
   ]
 }
